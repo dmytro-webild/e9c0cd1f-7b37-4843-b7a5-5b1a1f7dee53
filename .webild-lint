@@ -1,0 +1,12 @@
+src/components/Layout.tsx
+src/components/custom/Custom3d.tsx
+src/components/sections/contact/ContactVisitSlab.tsx
+src/components/sections/faq/FaqTwoVoiceAccordion.tsx
+src/components/sections/features/FeaturesModelFlightJetex.tsx
+src/components/sections/features/ProcessTwoVoiceSteps.tsx
+src/components/sections/footer/FooterTabPanel.tsx
+src/components/sections/gallery/GallerySidewaysColourRun.tsx
+src/components/sections/hero/HeroShrinkSignedCardModel.tsx
+src/components/sections/pricing/PricingSilverTiers.tsx
+src/components/sections/testimonial/TestimonialFanStack.tsx
+src/pages/HomePage.tsx
