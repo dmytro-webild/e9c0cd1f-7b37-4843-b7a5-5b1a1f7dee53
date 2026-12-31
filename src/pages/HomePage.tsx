@@ -87,7 +87,7 @@ export default function HomePage() {
 
       <div id="gallery" data-webild-section="GallerySidewaysColourRun" data-webild-section-id="GallerySidewaysColourRun-1" data-section="gallery" data-scene data-gallery>
         <GallerySidewaysColourRun
-          statement="500+ sessions, natural light, honest frames in every season."
+          statement="500+ sessions, 500+ Stories told "
           statementEmphasis={[
             "natural",
             "honest"
@@ -96,7 +96,7 @@ export default function HomePage() {
             {
               imageSrc: "https://storage.googleapis.com/webild/users/user_3ODv60DyaAw4I4VTR3FFDmnWuX5/uploaded-1798693219130-qw24ybmp.jpg",
               imageAlt: "Beautiful stylish couple posing on the beach",
-              caption: "2023 · Coastal wedding union",
+              caption: "Wedding Photos",
               orientation: "landscape"
             },
             {
@@ -114,19 +114,19 @@ export default function HomePage() {
             {
               imageSrc: "https://storage.googleapis.com/webild/users/user_3ODv60DyaAw4I4VTR3FFDmnWuX5/uploaded-1798693988888-h9m3uyzg.jpg",
               imageAlt: "Medium shot woman reading on armchair",
-              caption: "2024 · Quiet home reading corner",
+              caption: "Solo Action Photo",
               orientation: "portrait"
             },
             {
               imageSrc: "https://storage.googleapis.com/webild/users/user_3ODv60DyaAw4I4VTR3FFDmnWuX5/uploaded-1798694379809-2sxso9uj.jpg",
               imageAlt: "Set up of a studio shoot",
-              caption: "2024 · Studio headshot session",
+              caption: "Solo Action Shots",
               orientation: "landscape"
             },
             {
               imageSrc: "https://storage.googleapis.com/webild/users/user_3ODv60DyaAw4I4VTR3FFDmnWuX5/uploaded-1798693924015-fi4kbm1d.jpg",
               imageAlt: "Ramadan lantern with warm candlelight glow in dark night setting",
-              caption: "2025 · Evening group celebration",
+              caption: "Team Photos",
               orientation: "landscape"
             },
             {
