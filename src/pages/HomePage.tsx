@@ -58,7 +58,7 @@ export default function HomePage() {
           items={[
             {
               side: "right",
-              label: "The optics",
+              label: "Capture your moment ",
               title: "Fast prime",
               serif: "lenses only",
               description: "Full-frame bodies and bright prime glass capture soft depth, crisp detail, and true skin tones.",
