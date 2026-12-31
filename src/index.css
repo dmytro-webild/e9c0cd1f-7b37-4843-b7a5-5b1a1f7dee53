@@ -1,5 +1,4 @@
-@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap");
-@import url("https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=Mona+Sans:wght@400;500;600;700&family=Mona+Sans:wght@400;500;600;700&display=swap");
 @import "tailwindcss";
 @import "./styles/animations.css";
 @import "./styles/masks.css";
@@ -10,15 +9,15 @@
 
 /* webild:theme-ai */
 :root {
-  --primary-cta: #1d181b;
-  --primary-cta-text: #f5f1f3;
-  --secondary-cta: #0e0b0d;
-  --secondary-cta-text: #f5f1f3;
-  --background-accent: #d89cb4;
+  --primary-cta: #e6e8eb;
+  --primary-cta-text: #0b0b0c;
+  --secondary-cta: #eeeeec;
+  --secondary-cta-text: #0b0b0c;
+  --background-accent: #f0c4bc;
 
-  --background: #f2edef;
-  --foreground: #0e0b0d;
-  --card: #e7dfe3;
+  --background: #0b0b0c;
+  --foreground: #f4f4f2;
+  --card: #1a1a1c;
   --card-foreground: var(--foreground);
   --popover: #141416;
   --popover-foreground: #f4f4f2;
@@ -26,20 +25,20 @@
   --primary-foreground: var(--primary-cta-text);
   --secondary: var(--secondary-cta);
   --secondary-foreground: var(--secondary-cta-text);
-  --muted: #e7dfe3;
-  --muted-foreground: #5d5459;
+  --muted: #1a1a1c;
+  --muted-foreground: #a7abb0;
   --accent: var(--background-accent);
-  --accent-foreground: #0e0b0d;
-  --deep: #0e0b0d;
-  --deep-foreground: #f5f1f3;
+  --accent-foreground: #0b0b0c;
+  --deep: #050506;
+  --deep-foreground: #f4f4f2;
   --destructive: #f26a1b;
   --destructive-foreground: #0b0b0c;
-  --border: #d6cbd0;
+  --border: #2a2a2d;
   --input: #2a2a2d;
-  --ring: #0e0b0d;
+  --ring: #d9dbdf;
 
-  --font-heading: "Cormorant Garamond", "Helvetica Neue", Helvetica, Arial, sans-serif;
-  --font-body: "DM Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font-heading: "Mona Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font-body: "Mona Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
   --font-label: "Mona Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
   --font-accent: "Instrument Serif", Georgia, "Times New Roman", serif;
   --heading-weight: 800;
@@ -125,14 +124,14 @@
     margin: 0;
     background-color: var(--background);
     color: var(--foreground);
-    font-family: "DM Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-family: "Mona Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
     font-weight: 300;
     letter-spacing: 0;
     min-height: 100vh;
   }
 
   h1, h2, h3, h4, h5, h6 {
-    font-family: "Cormorant Garamond", "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-family: "Mona Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
     font-weight: var(--heading-weight);
     font-stretch: 78%;
     letter-spacing: var(--heading-tracking);
