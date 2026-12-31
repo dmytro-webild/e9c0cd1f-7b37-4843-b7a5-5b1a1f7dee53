@@ -54,15 +54,15 @@ export default function HomePage() {
 
       <div id="flight" data-webild-section="FeaturesModelFlightJetex" data-webild-section-id="FeaturesModelFlightJetex-1" data-section="flight">
         <FeaturesModelFlightJetex
-          ariaLabel="Shotsbyeli camera kit and lighting"
+          ariaLabel="Shotsbyeli moments and storytelling"
           items={[
             {
               side: "right",
-              label: "Capture your moment ",
-              title: "Fast prime",
-              serif: "lenses only",
-              description: "Full-frame bodies and bright prime glass capture soft depth, crisp detail, and true skin tones.",
-              note: "35mm, 50mm & 85mm primes",
+              label: "The moment",
+              title: "Capture",
+              serif: "your moment",
+              description: "Relaxed direction and natural timing preserve the real emotion, movement, and quiet details that make the day yours.",
+              note: "Honest, unforced frames",
               pose: {
                 ry: -45,
                 rx: 6,
@@ -70,11 +70,11 @@ export default function HomePage() {
               }
             },
             {
-              label: "The light",
-              title: "Shaped for",
-              serif: "every setting",
-              description: "Portable strobes pair with open daylight so every frame feels relaxed, balanced, and true to life.",
-              note: "500+ sessions completed",
+              label: "Your story",
+              title: "Tell your",
+              serif: "story",
+              description: "Still frames and motion come together so you can relive how everything truly felt, long after the day has passed.",
+              note: "One photo or video at a time",
               pose: {
                 ry: -135,
                 rx: 10,
