@@ -234,7 +234,7 @@ export default function HomePage() {
               quote: "My new headshots felt completely unforced. Quiet direction and soft window light brought out expressions I actually recognize.",
               name: "Abigail Price",
               role: "Actor, Independent",
-              imageSrc: "https://img.b2bpic.net/free-photo/medium-shot-young-woman-posing_23-2149412673.jpg",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3ODv60DyaAw4I4VTR3FFDmnWuX5/uploaded-1798694476322-d5rtg0rx.jpg",
               imageAlt: "Medium shot young woman posing"
             },
             {
@@ -255,28 +255,28 @@ export default function HomePage() {
               quote: "Clean framing, calm pacing, and true skin tones. Our final portrait gallery was ready to print with zero fuss.",
               name: "Tyler Coleman",
               role: "Creative Director, Vogue Group",
-              imageSrc: "https://img.b2bpic.net/free-photo/side-view-young-man-posing-chair_23-2149518282.jpg",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3ODv60DyaAw4I4VTR3FFDmnWuX5/uploaded-1798697115384-thluylro.jpg",
               imageAlt: "Side view young man posing on chair"
             },
             {
               quote: "Those monochrome studio portraits captured the exact mood of my EP before a single track was even released.",
               name: "Priya Bennett",
               role: "Musician, Sound Waves",
-              imageSrc: "https://img.b2bpic.net/free-photo/black-white-view-person-playing-electric-guitar_23-2151406232.jpg",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3ODv60DyaAw4I4VTR3FFDmnWuX5/uploaded-1798697128674-a7ozo2g5.jpg",
               imageAlt: "Black and white view of person playing electric guitar"
             },
             {
               quote: "I usually freeze on camera, yet minutes into our golden hour session I forgot the lens was there.",
               name: "Leah Brooks",
               role: "Outdoor portrait client",
-              imageSrc: "https://img.b2bpic.net/free-photo/beautiful-cute-smiling-blond-teenager-model-with-no-makeup-summer-hipster-white-dress-running-street-sunglasses-turn-around_158538-12766.jpg",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3ODv60DyaAw4I4VTR3FFDmnWuX5/uploaded-1798697317152-lhxufbun.jpg",
               imageAlt: "Beautiful cute smiling blond teenager model with no makeup in summer hipster white dress running on the street in sunglasses. Turn around"
             },
             {
               quote: "We asked for candid evening coverage and received an album full of quiet glances, real laughter, and crisp low-light detail.",
               name: "Connor Morales",
               role: "Event host & client",
-              imageSrc: "https://img.b2bpic.net/free-photo/smiling-man-sitting-with-newspaper-coffee-shop_1170-2060.jpg",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3ODv60DyaAw4I4VTR3FFDmnWuX5/uploaded-1798697155267-zatkosua.jpg",
               imageAlt: "Smiling man sitting with a newspaper in coffee shop"
             }
           ]}
