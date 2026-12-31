@@ -44,7 +44,7 @@ export default function Layout() {
               href: "#contact-visit-slab"
             }
           ]}
-          logoSrc="https://storage.googleapis.com/webild/users/user_3ODv60DyaAw4I4VTR3FFDmnWuX5/uploaded-1798691924703-8hiev6w0.png"
+          logoSrc="https://storage.googleapis.com/webild/users/user_3ODv60DyaAw4I4VTR3FFDmnWuX5/uploaded-1798697648132-y1hojslj.png"
         />
       </header>
       <main className="flex-grow" data-button="silver" data-card="filled" data-pattern="contour">
@@ -54,7 +54,7 @@ export default function Layout() {
         <FooterTabPanel
           titleHeavy="Moments worth"
           titleSerif="holding onto."
-          imageSrc="https://img.b2bpic.net/free-photo/pretty-tanned-girl-white-summer-blouse-holds-guys-hand-while-he-photographs-her-white-background_197531-26341.jpg"
+          imageSrc="https://storage.googleapis.com/webild/users/user_3ODv60DyaAw4I4VTR3FFDmnWuX5/uploaded-1798696118632-5ebs0ial.jpg"
           imageAlt="Photographer capturing a studio portrait for Shotsbyeli"
           pagesTitle="Pages"
           pages={[
@@ -98,7 +98,7 @@ export default function Layout() {
               href: "#"
             }
           ]}
-          logoSrc="https://storage.googleapis.com/webild/users/user_3ODv60DyaAw4I4VTR3FFDmnWuX5/uploaded-1798691924703-8hiev6w0.png"
+          logoSrc="https://storage.googleapis.com/webild/users/user_3ODv60DyaAw4I4VTR3FFDmnWuX5/uploaded-1798697648132-y1hojslj.png"
         />
       </footer>
     </div>
